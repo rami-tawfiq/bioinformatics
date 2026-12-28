@@ -1,0 +1,25 @@
+{
+  "name": "PTB-XL",
+  "version": "1.0.3",
+  "physionet_path": "ptb-xl/1.0.3",
+  "metadata_csv": "ptbxl_database.csv",
+  "mapping_csv": "scp_statements.csv",
+  "mapping_column": "diagnostic_class",
+  "columns": {
+    "ecg_id": "ecg_id",
+    "patient_id": "patient_id",
+    "age": "age",
+    "sex": "sex",
+    "report": "report",
+    "scp_codes": "scp_codes",
+    "filename_hr": "filename_hr",
+    "filename_lr": "filename_lr"
+  },
+  "classes": {
+    "NORM": ["Normal ECG", "تخطيط قلب طبيعي"],
+    "MI": ["Myocardial infarction", "احتشاء عضلة القلب"],
+    "STTC": ["ST/T change", "تغيّرات ST/T"],
+    "CD": ["Conduction disturbance", "اضطراب التوصيل"],
+    "HYP": ["Hypertrophy", "تضخّم عضلة القلب"]
+  }
+}

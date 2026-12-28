@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ecg-viewer
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt && cd frontend && npm ci && npm run build
+    startCommand: uvicorn main:app --app-dir backend --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/dataset
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.11

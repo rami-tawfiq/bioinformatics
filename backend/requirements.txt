@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+wfdb[cloud]>=7.0,<8
+numpy
+pandas
+scipy
+neurokit2
+PyWavelets
